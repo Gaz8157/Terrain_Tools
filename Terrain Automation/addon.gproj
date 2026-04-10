@@ -1,0 +1,8 @@
+GameProject {
+ ID "TerrainAutomation"
+ GUID "684876344DA83476"
+ TITLE "Terrain Automation"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}
